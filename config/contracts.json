@@ -1,0 +1,11 @@
+{
+	"gnosisSafeL2": {
+		"address": "0x7Fd017cBD24b951fef6f0F907D4719D02388c8c8"
+	},
+	"compatibilityFallbackHandler": {
+		"address": "0xdd5B9C0F2E8FED2808000fB4c1BA45c8485222de"
+	},
+	"safeProxyFactory": {
+		"address": "0xeA3065466332534b25DB041d34773C7206F3884A"
+	}
+}
